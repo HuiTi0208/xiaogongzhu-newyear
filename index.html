@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>小公主 💗</title>
+<style>
+body {
+  background: #ffeaf4;
+  font-family: "Microsoft JhengHei", sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+  color: #cc5f9b;
+}
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+p {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+#yes {
+  background: #ff9ac4;
+  color: white;
+}
+#no {
+  background: #ffcce0;
+  color: #a85d8a;
+  position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>小公主 💗</h1>
+<p>妳願意陪我一起跨年嗎？</p>
+
+<button id="yes" onclick="alert('那太好了 💗 我等妳 🌙')">願意</button>
+<button id="no">不願意</button>
+
+<script>
+document.getElementById("no").addEventListener("mouseover", function(){
+  this.style.left = (Math.random() * 300) + "px";
+  this.style.top = (Math.random() * 500) + "px";
+});
+</script>
+
+</body>
+</html>
